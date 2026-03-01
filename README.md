@@ -8,7 +8,6 @@ understand the evolution of Java's design philosophy: immutability,
 functional programming patterns, improved domain modeling (records,
 sealed classes), modern concurrency, and cleaner APIs.
 
-This is a deliberate, incremental upgrade process --- one topic per day.
 
 ------------------------------------------------------------------------
 
@@ -46,7 +45,8 @@ This repository is intentionally code-centric.
 The conceptual notes and detailed reflections are not stored here.
 
 All Markdown notes (`.md` files) are maintained in my public Obsidian
-vault.
+
+vault at this (link)[https://github.com/bubbobne/knowledge-vault]
 
 This separation allows:
 
