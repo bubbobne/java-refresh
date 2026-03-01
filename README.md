@@ -1,4 +1,4 @@
-# Java Modern Refresh
+# Java  Refresh
 
 This repository documents my structured journey from Java 7/8 knowledge
 to modern Java (17--21+).
